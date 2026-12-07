@@ -1,0 +1,7 @@
+-dontwarn com.google.android.gms.**
+-dontwarn com.android.billingclient.**
+-dontwarn androidx.media3.**
+-keep class androidx.media3.transformer.** { *; }
+-keep class androidx.media3.effect.** { *; }
+-keep class androidx.media3.common.** { *; }
+-keepattributes *Annotation*
